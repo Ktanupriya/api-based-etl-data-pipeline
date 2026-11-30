@@ -16,6 +16,14 @@ JSON data, and loads the processed records into an SQLite database.
 5. Load the transformed records into SQLite.
 6. Maintain pipeline logs and handle errors.
 
+## Key Features
+- Automated ETL workflow (Extract, Transform, Load)
+- REST API data extraction
+- JSON data cleaning and transformation
+- SQLite database integration
+- Modular Python functions
+- Exception handling and logging
+
 ## Technologies Used
 
 - Python
